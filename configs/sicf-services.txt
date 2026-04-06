@@ -1,0 +1,18 @@
+# Palantir Foundry SAP Connector - SICF Services
+# These services must be active in transaction SICF after installation
+# Path: /sap/palantir/*
+#
+# Verify via: Transaction SICF → Navigate to /sap/palantir/
+# All services should show green (active) status
+#
+# If inactive, right-click → Activate Service
+
+/sap/palantir/system          # System information and resource checks
+/sap/palantir/connector       # Main connector endpoint for data extraction
+/sap/palantir/metadata        # SAP metadata discovery (data dictionary)
+/sap/palantir/health          # Health check endpoint
+/sap/palantir/config          # Configuration endpoint
+
+# Verification URLs (replace <sap-server> and <port>):
+# https://<sap-server>:<port>/sap/palantir/system?obj=resource
+# https://<sap-server>:<port>/sap/palantir/system?obj=info

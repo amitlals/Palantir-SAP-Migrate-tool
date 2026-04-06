@@ -1,0 +1,33 @@
+{
+  "_description": "Palantir Foundry SAP Connector - Default Resource Check Thresholds",
+  "_note": "These thresholds are checked before every data page request. If the SAP system exceeds these limits, the connector backs off and retries later.",
+  "_configured_via": "/PALANTIR/POST_INST (Step 5) or /PALANTIR/PARAM",
+  "resource_thresholds": {
+    "cpu_load": {
+      "value": 80,
+      "unit": "percentage",
+      "description": "Maximum CPU load percentage before connector backs off"
+    },
+    "cpu_user": {
+      "value": 80,
+      "unit": "percentage",
+      "description": "Maximum CPU user percentage before connector backs off"
+    },
+    "memory_free": {
+      "value": 5,
+      "unit": "percentage",
+      "description": "Minimum free memory percentage required for extraction"
+    },
+    "min_background_process": {
+      "value": 1,
+      "unit": "count",
+      "description": "Minimum available background work processes"
+    },
+    "min_dia_process": {
+      "value": 1,
+      "unit": "count",
+      "description": "Minimum available dialog work processes"
+    }
+  },
+  "verification_url": "https://<sap-server>:<port>/sap/palantir/system?obj=resource"
+}

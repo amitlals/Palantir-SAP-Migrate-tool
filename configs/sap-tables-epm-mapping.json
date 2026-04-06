@@ -1,0 +1,55 @@
+{
+  "_description": "SAP EPM Demo Table Name Mappings",
+  "_note": "SAP A4H Developer Edition uses EPM (Enterprise Procurement Model) demo tables with SNWD_* prefix. Standard documentation may reference ZDMO_* or standard table names. Use this mapping to find the correct table names in your dev environment.",
+  "epm_mappings": {
+    "sales_order_items": {
+      "epm_name": "SNWD_SO_I",
+      "standard_name": "VBAP",
+      "zdmo_name": "ZDMO_SOI",
+      "description": "Sales Order Items"
+    },
+    "sales_order_header": {
+      "epm_name": "SNWD_SO",
+      "standard_name": "VBAK",
+      "zdmo_name": "ZDMO_SO",
+      "description": "Sales Order Header"
+    },
+    "business_partner": {
+      "epm_name": "SNWD_BPA",
+      "standard_name": "KNA1/LFA1",
+      "zdmo_name": "ZDMO_BPA",
+      "description": "Business Partners (Customers & Vendors)"
+    },
+    "product_data": {
+      "epm_name": "SNWD_PD",
+      "standard_name": "MARA",
+      "zdmo_name": "ZDMO_PD",
+      "description": "Product / Material Master Data"
+    },
+    "product_category": {
+      "epm_name": "SNWD_PC",
+      "standard_name": "T023",
+      "zdmo_name": "ZDMO_PC",
+      "description": "Product Categories"
+    },
+    "product_text": {
+      "epm_name": "SNWD_TEXT",
+      "standard_name": "MAKT",
+      "zdmo_name": "ZDMO_TEXT",
+      "description": "Product Texts / Descriptions"
+    },
+    "stock": {
+      "epm_name": "SNWD_STOCK",
+      "standard_name": "MARD",
+      "zdmo_name": "ZDMO_STOCK",
+      "description": "Stock / Inventory Data"
+    }
+  },
+  "workflow_tables": {
+    "order_to_cash": ["VBAK", "VBAP", "VBFA", "LIPS", "VBRP", "VBRK", "BKPF", "ACDOCA", "CDHDR", "CDPOS", "MARA", "KNA1"],
+    "procure_to_pay": ["EKKO", "EKPO", "EBAN", "EKBE", "RBKP", "RSEG", "BKPF", "BSEG", "LFA1", "MARA"],
+    "supply_chain_core": ["MARA", "MARC", "MARD", "MAKT", "T001W", "T001L"],
+    "supply_chain_production": ["AUFK", "AFKO", "AFPO", "AFFL", "AFVC"],
+    "supply_chain_logistics": ["LIKP", "LIPS", "VTTK", "VTTP", "LQUA"]
+  }
+}
